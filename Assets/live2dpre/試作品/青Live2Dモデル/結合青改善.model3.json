@@ -1,0 +1,10 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "結合青改善.moc3",
+		"Textures": [
+			"結合青改善.2048/texture_00.png"
+		],
+		"DisplayInfo": "結合青改善.cdi3.json"
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "aiueo.moc3",
+		"Textures": [
+			"aiueo.2048/texture_00.png"
+		],
+		"DisplayInfo": "aiueo.cdi3.json"
+	}
+}
